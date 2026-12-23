@@ -1,6 +1,8 @@
 #  JanVaani AI: Grievance Intake Operator Tool
 
-> Student project. This is not a government website.
+**Live demo:** https://gurudeep306.github.io/Janvaani/
+
+> Student project. This is not a government website. The live demo runs in your browser with the built-in rules; the AI models work only when you run the server with your own keys.
 
 **JanVaani** (Voice of the People) is an advanced, AI-driven grievance redressal system designed for helpdesk operators. It allows operators to seamlessly record citizen complaints via voice or text in multiple Indian languages, automatically categorizes them, sets Service Level Agreement (SLA) deadlines, and routes them to the appropriate department using an innovative **8-Layer AI Language Detection Engine**.
 
@@ -71,6 +73,8 @@ npm start --prefix Backend
 Run the tests with `npm test --prefix Backend`.
 
 ## Put it online
+
+The live demo is built by `demo/build.sh` and published from `main` by GitHub Actions. To host the full server with the AI models, use Render:
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Gurudeep306/Janvaani)
 

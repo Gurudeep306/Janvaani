@@ -1,0 +1,4395 @@
+[
+ {
+  "id": 97,
+  "ticket_id": "JV-5E38EB63",
+  "created_at": "2026-04-07 21:58:06",
+  "created_at_ist": "8/4/2026, 3:28:06 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "हमारे मोहल्ले में पिछले पांच दिनों से पानी नहीं आ रहा है, बच्चे और बुजुर्ग बहुत परेशान हैं",
+  "token_count": 18,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Hindi",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Hindi": 56.33,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 17,
+   "coveredWords": 17,
+   "topLang": "Hindi",
+   "topMatches": [
+    {
+     "word": "हमारे",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "मोहल्ले",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "में",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "पिछले",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "पांच",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "दिनों",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "से",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "पानी",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "नहीं",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "रहा",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "है",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "बच्चे",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "और",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "बुजुर्ग",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "बहुत",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "परेशान",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "हैं",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Water Supply & Sanitation",
+  "official_dept_name": "Department of Water Supply & Sanitation",
+  "severity": "HIGH",
+  "severity_reason": "Five-day water outage affects entire locality, causing major disruption to daily life.",
+  "nodal_officer": "Executive Engineer (Water Supply)",
+  "portal_to_log": "Integrated Water Supply Grievance Portal",
+  "reference_act": "Water (Prevention and Control of Pollution) Act 1974",
+  "inter_dept": "None",
+  "formal_grievance": "The residents of the locality have been without piped water supply for the past five days, causing severe hardship to children and elderly residents. The prolonged outage has disrupted all domestic activities and poses health risks. Immediate restoration of water supply is requested to alleviate public suffering.",
+  "operator_script": "आपकी शिकायत दर्ज कर दी गई है। आपका टिकट नंबर JV-5E38EB63 है। सात दिनों के भीतर समस्या का समाधान करा दिया जाएगा।",
+  "sla_deadline": "8/4/2026, 3:28:06 pm (within 12h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 7.11,
+  "escalation_chain": [
+   "Junior Engineer",
+   "Assistant Engineer",
+   "Executive Engineer",
+   "Superintending Engineer",
+   "Chief Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 97,
+    "ticket_id": "JV-5E38EB63",
+    "updated_at": "2026-04-07 21:58:06",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Water Supply & Sanitation. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 977,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L1-unicode",
+    "voted_lang": "Hindi",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 978,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Hindi",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 979,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 980,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L4-franc(hin)",
+    "voted_lang": "Hindi",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 981,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 99,
+    "weight": 3
+   },
+   {
+    "id": 982,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 983,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 984,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 985,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Hindi",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 986,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Hindi",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 987,
+    "ticket_id": "JV-5E38EB63",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Hindi",
+    "confidence": 98,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 98,
+  "ticket_id": "JV-F38962E2",
+  "created_at": "2026-04-07 21:58:09",
+  "created_at_ist": "8/4/2026, 3:28:09 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "మా గ్రామంలో మూడు రోజులుగా కరెంటు లేదు, చీకటిలో పిల్లలు చదువుకోలేకపోతున్నారు",
+  "token_count": 9,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Telugu",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Telugu": 53.82999999999999,
+   "Hindi": 1.44,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 9,
+   "coveredWords": 9,
+   "topLang": "Telugu",
+   "topMatches": [
+    {
+     "word": "మా",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "గ్రామంలో",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "మూడు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "రోజులుగా",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "కరెంటు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "లేదు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "చీకటిలో",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "పిల్లలు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "చదువుకోలేకపోతున్నారు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Electricity & Power",
+  "official_dept_name": "State Electricity Distribution Company (DISCOM)",
+  "severity": "HIGH",
+  "severity_reason": "Three-day power outage severely disrupting children's education and daily life.",
+  "nodal_officer": "Assistant Engineer (Operations)",
+  "portal_to_log": "Grievance Redressal Portal – Energy Department",
+  "reference_act": "Electricity Act 2003, Section 43 (duty to supply)",
+  "inter_dept": "Education",
+  "formal_grievance": "The village has experienced a complete electricity outage for the past three days, preventing schoolchildren from studying after dark and causing widespread disruption to daily activities. The prolonged blackout poses safety risks and hampers educational progress. Immediate restoration of power supply is requested to normalize living conditions and support student learning.",
+  "operator_script": "మీ ఫిర్యాదు విద్యుత్ శాఖలో నమోదు చేశాం. టికెట్ నంబర్ JV-F38962E2. ఏడు రోజుల్లో సమస్య పరిష్కారం కోసం ప్రయత్నిస్తాం.",
+  "sla_deadline": "8/4/2026, 9:28:09 am (within 6h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 2.67,
+  "escalation_chain": [
+   "Lineman",
+   "Junior Engineer",
+   "ADE",
+   "Divisional Engineer",
+   "Superintending Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 98,
+    "ticket_id": "JV-F38962E2",
+    "updated_at": "2026-04-07 21:58:09",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Electricity & Power. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 988,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L1-unicode",
+    "voted_lang": "Telugu",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 989,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Telugu",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 990,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 991,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L4-franc(tel)",
+    "voted_lang": "Telugu",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 992,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 48,
+    "weight": 3
+   },
+   {
+    "id": 993,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Telugu",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 994,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Telugu",
+    "confidence": 99,
+    "weight": 6
+   },
+   {
+    "id": 995,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Telugu",
+    "confidence": 99,
+    "weight": 4
+   },
+   {
+    "id": 996,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Telugu",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 997,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Telugu",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 998,
+    "ticket_id": "JV-F38962E2",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Telugu",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 99,
+  "ticket_id": "JV-2B590257",
+  "created_at": "2026-04-07 21:58:12",
+  "created_at_ist": "8/4/2026, 3:28:12 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "எங்கள் தெருவில் பெரிய பள்ளம் விழுந்துள்ளது, இரவில் விபத்துகள் நடக்கும் அபாயம் உள்ளது",
+  "token_count": 10,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Tamil",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Tamil": 53.669999999999995,
+   "Hindi": 1.0499999999999998,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 10,
+   "coveredWords": 10,
+   "topLang": "Tamil",
+   "topMatches": [
+    {
+     "word": "எங்கள்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "தெருவில்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "பெரிய",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "பள்ளம்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "விழுந்துள்ளது",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "இரவில்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "விபத்துகள்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "நடக்கும்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "அபாயம்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "உள்ளது",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Roads & Infrastructure",
+  "official_dept_name": "Public Works Department / Municipal Corporation",
+  "severity": "HIGH",
+  "severity_reason": "Large pothole poses immediate accident risk at night.",
+  "nodal_officer": "Executive Engineer, Roads Division",
+  "portal_to_log": "CM Dashboard",
+  "reference_act": "Tamil Nadu Highways Act, 2001",
+  "inter_dept": "None",
+  "formal_grievance": "A large pothole has formed on the street, creating a significant hazard for vehicles and pedestrians during nighttime. The defect increases the likelihood of accidents and injuries. Immediate repair is requested to restore safe passage. The exact location within the ward needs verification.",
+  "operator_script": "உங்கள் புகார் பதிவு செய்யப்பட்டுள்ளது. உங்கள் டிக்கெட் எண் JV-2B590257. ஏழு நாட்களுக்குள் நடவடிக்கை எடுக்கப்படும்.",
+  "sla_deadline": "9/4/2026, 3:28:12 am (within 24h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 3.03,
+  "escalation_chain": [
+   "Ward Engineer",
+   "Junior Engineer",
+   "Assistant Engineer",
+   "Executive Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 99,
+    "ticket_id": "JV-2B590257",
+    "updated_at": "2026-04-07 21:58:12",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Roads & Infrastructure. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 999,
+    "ticket_id": "JV-2B590257",
+    "layer": "L1-unicode",
+    "voted_lang": "Tamil",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1000,
+    "ticket_id": "JV-2B590257",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Tamil",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1001,
+    "ticket_id": "JV-2B590257",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1002,
+    "ticket_id": "JV-2B590257",
+    "layer": "L4-franc(tam)",
+    "voted_lang": "Tamil",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1003,
+    "ticket_id": "JV-2B590257",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 35,
+    "weight": 3
+   },
+   {
+    "id": 1004,
+    "ticket_id": "JV-2B590257",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Tamil",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1005,
+    "ticket_id": "JV-2B590257",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Tamil",
+    "confidence": 99,
+    "weight": 6
+   },
+   {
+    "id": 1006,
+    "ticket_id": "JV-2B590257",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Tamil",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1007,
+    "ticket_id": "JV-2B590257",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Tamil",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1008,
+    "ticket_id": "JV-2B590257",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Tamil",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1009,
+    "ticket_id": "JV-2B590257",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Tamil",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 100,
+  "ticket_id": "JV-EEDBCAA6",
+  "created_at": "2026-04-07 21:58:15",
+  "created_at_ist": "8/4/2026, 3:28:15 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "আমাদের এলাকার সরকারি হাসপাতালে ডাক্তার নেই, রোগীরা চিকিৎসা পাচ্ছে না",
+  "token_count": 10,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Bengali",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Bengali": 53.669999999999995,
+   "Hindi": 2.46,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 10,
+   "coveredWords": 10,
+   "topLang": "Bengali",
+   "topMatches": [
+    {
+     "word": "আমাদের",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "এলাকার",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "সরকারি",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "হাসপাতালে",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ডাক্তার",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "নেই",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "রোগীরা",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "চিকিৎসা",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "পাচ্ছে",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "না",
+     "lang": "Bengali",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Public Health & Hospitals",
+  "official_dept_name": "District Health & Family Welfare Department",
+  "severity": "HIGH",
+  "severity_reason": "Complete absence of doctors in a government hospital denies essential healthcare to citizens.",
+  "nodal_officer": "Chief Medical Officer (CMO)",
+  "portal_to_log": "e-Gov Health Portal",
+  "reference_act": "Clinical Establishments (Registration and Regulation) Act, 2010",
+  "inter_dept": "None",
+  "formal_grievance": "The government hospital in the area has no doctors on duty, leaving patients without access to medical treatment. Citizens are being turned away, causing significant health risks and distress. Immediate deployment of medical staff is required to restore essential services.",
+  "operator_script": "আপনার অভিযোগটি সফলভাবে দায়ের করা হয়েছে। আপনার টিকেট নম্বর JV-EEDBCAA6। আমরা ৭ দিনের মধ্যে সমাধানের আশ্বাস দিচ্ছি।",
+  "sla_deadline": "8/4/2026, 7:28:15 am (within 4h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 3.07,
+  "escalation_chain": [
+   "ASHA/ANM",
+   "PHC Medical Officer",
+   "CHC In-charge",
+   "Civil Surgeon",
+   "CMO"
+  ],
+  "statusHistory": [
+   {
+    "id": 100,
+    "ticket_id": "JV-EEDBCAA6",
+    "updated_at": "2026-04-07 21:58:15",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Public Health & Hospitals. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1010,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L1-unicode",
+    "voted_lang": "Bengali",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1011,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Bengali",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1012,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1013,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L4-franc(ben)",
+    "voted_lang": "Bengali",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1014,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 82,
+    "weight": 3
+   },
+   {
+    "id": 1015,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Bengali",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1016,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Bengali",
+    "confidence": 99,
+    "weight": 6
+   },
+   {
+    "id": 1017,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Bengali",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1018,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Bengali",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1019,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Bengali",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1020,
+    "ticket_id": "JV-EEDBCAA6",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Bengali",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 101,
+  "ticket_id": "JV-3DB56C14",
+  "created_at": "2026-04-07 21:58:18",
+  "created_at_ist": "8/4/2026, 3:28:18 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "ನಮ್ಮ ಬಡಾವಣೆಯಲ್ಲಿ ಒಂದು ವಾರದಿಂದ ಕಸ ಸಂಗ್ರಹಣೆ ಆಗಿಲ್ಲ, ದುರ್ವಾಸನೆ ಹರಡುತ್ತಿದೆ",
+  "token_count": 9,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Kannada",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Kannada": 53.669999999999995,
+   "Hindi": 1.35,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 9,
+   "coveredWords": 9,
+   "topLang": "Kannada",
+   "topMatches": [
+    {
+     "word": "ನಮ್ಮ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ಬಡಾವಣೆಯಲ್ಲಿ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ಒಂದು",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ವಾರದಿಂದ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ಕಸ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ಸಂಗ್ರಹಣೆ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ಆಗಿಲ್ಲ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ದುರ್ವಾಸನೆ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ಹರಡುತ್ತಿದೆ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Municipal Solid Waste",
+  "official_dept_name": "Urban Local Body / Municipal Corporation",
+  "severity": "HIGH",
+  "severity_reason": "Accumulated garbage for a week creates public health nuisance and foul odour.",
+  "nodal_officer": "Municipal Solid Waste Nodal Officer",
+  "portal_to_log": "Swachh Bharat MIS",
+  "reference_act": "Municipal Solid Waste (Management & Handling) Rules, 2016",
+  "inter_dept": "None",
+  "formal_grievance": "Garbage has not been collected in the locality for the past one week, resulting in accumulation of waste and spread of foul odour. The situation is causing inconvenience to residents and poses a public health concern. Immediate action is required to resume waste collection and ensure cleanliness in the area.",
+  "operator_script": "ನಿಮ್ಮ ದೂರು Municipal Solid Waste ಇಲಾಖೆಗೆ ದಾಖಲಿಸಲಾಗಿದೆ. ಟಿಕೆಟ್ ಸಂಖ್ಯೆ JV-3DB56C14. ಏಳು ದಿನಗಳ ಒಳಗೆ ಸಮಸ್ಯೆ ಪರಿಹರಿಸಲಾಗುವುದು.",
+  "sla_deadline": "8/4/2026, 3:28:18 pm (within 12h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 3.14,
+  "escalation_chain": [
+   "Safai Karmachari Supervisor",
+   "Sanitary Inspector",
+   "Health Officer",
+   "Commissioner"
+  ],
+  "statusHistory": [
+   {
+    "id": 101,
+    "ticket_id": "JV-3DB56C14",
+    "updated_at": "2026-04-07 21:58:18",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Municipal Solid Waste. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1021,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L1-unicode",
+    "voted_lang": "Kannada",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1022,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Kannada",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1023,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1024,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L4-franc(kan)",
+    "voted_lang": "Kannada",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1025,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 45,
+    "weight": 3
+   },
+   {
+    "id": 1026,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Kannada",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1027,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Kannada",
+    "confidence": 99,
+    "weight": 6
+   },
+   {
+    "id": 1028,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Kannada",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1029,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Kannada",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1030,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Kannada",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1031,
+    "ticket_id": "JV-3DB56C14",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Kannada",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 102,
+  "ticket_id": "JV-3C9C0E63",
+  "created_at": "2026-04-07 21:58:22",
+  "created_at_ist": "8/4/2026, 3:28:22 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "आमच्या भागात गेल्या आठवड्यापासून पाण्याची तीव्र टंचाई आहे, कृपया लवकर सोडवा",
+  "token_count": 11,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Marathi",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Marathi": 53.17999999999999,
+   "Hindi": 1.6500000000000001,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 11,
+   "coveredWords": 11,
+   "topLang": "Marathi",
+   "topMatches": [
+    {
+     "word": "आमच्या",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "भागात",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "गेल्या",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "आठवड्यापासून",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "पाण्याची",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "तीव्र",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "टंचाई",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "आहे",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "कृपया",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "लवकर",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "सोडवा",
+     "lang": "Marathi",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Water Supply & Sanitation",
+  "official_dept_name": "Department of Water Supply & Sanitation",
+  "severity": "HIGH",
+  "severity_reason": "No water supply for a week causes major public health risk.",
+  "nodal_officer": "Executive Engineer (Water Supply)",
+  "portal_to_log": "JanVaani Water Portal",
+  "reference_act": "Maharashtra Water Supply Act 2017",
+  "inter_dept": "None",
+  "formal_grievance": "The residents of the locality have been experiencing severe water shortage for the past week. The absence of piped supply has forced people to fetch water from distant sources, disrupting daily life and posing health hazards. Immediate restoration of regular water supply is requested to prevent further hardship and potential outbreak of water-borne diseases.",
+  "operator_script": "तक्रार दाखल केली आहे, टिकट क्रमांक JV-3C9C0E63 आहे. सात दिवसांत अभियंत्यांकडून पाहणी करून पाणीपुरवठा सुरळीत केला जाईल.",
+  "sla_deadline": "8/4/2026, 3:28:22 pm (within 12h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 3.32,
+  "escalation_chain": [
+   "Junior Engineer",
+   "Assistant Engineer",
+   "Executive Engineer",
+   "Superintending Engineer",
+   "Chief Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 102,
+    "ticket_id": "JV-3C9C0E63",
+    "updated_at": "2026-04-07 21:58:22",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Water Supply & Sanitation. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1032,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L1-unicode",
+    "voted_lang": "Marathi",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1033,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Marathi",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1034,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1035,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L4-franc(mar)",
+    "voted_lang": "Marathi",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1036,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 55,
+    "weight": 3
+   },
+   {
+    "id": 1037,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Marathi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1038,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Marathi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1039,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Marathi",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1040,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Marathi",
+    "confidence": 98,
+    "weight": 9
+   },
+   {
+    "id": 1041,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Marathi",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1042,
+    "ticket_id": "JV-3C9C0E63",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Marathi",
+    "confidence": 98,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 103,
+  "ticket_id": "JV-81FB64C8",
+  "created_at": "2026-04-07 21:58:25",
+  "created_at_ist": "8/4/2026, 3:28:25 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "ഞങ്ങളുടെ ഗ്രാമത്തിലെ പ്രധാന റോഡ് പൂർണമായും തകർന്നിരിക്കുന്നു, വാഹനങ്ങൾക്ക് കടന്നുപോകാൻ കഴിയുന്നില്ല",
+  "token_count": 9,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Malayalam",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Malayalam": 53.669999999999995,
+   "Hindi": 2.2199999999999998,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 9,
+   "coveredWords": 9,
+   "topLang": "Malayalam",
+   "topMatches": [
+    {
+     "word": "ഞങ്ങളുടെ",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ഗ്രാമത്തിലെ",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "പ്രധാന",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "റോഡ്",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "പൂർണമായും",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "തകർന്നിരിക്കുന്നു",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "വാഹനങ്ങൾക്ക്",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "കടന്നുപോകാൻ",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "കഴിയുന്നില്ല",
+     "lang": "Malayalam",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Roads & Infrastructure",
+  "official_dept_name": "Public Works Department / Municipal Corporation",
+  "severity": "HIGH",
+  "severity_reason": "Complete road failure blocks all vehicular access to the village.",
+  "nodal_officer": "Executive Engineer, Rural Roads Division",
+  "portal_to_log": "eGramSwaraj",
+  "reference_act": "Kerala Panchayat Raj Act 1994, Sec 207",
+  "inter_dept": "None",
+  "formal_grievance": "The main approach road to the village has fully collapsed, making it impossible for any vehicles to pass. Residents are stranded and emergency services cannot reach the area. Immediate reconstruction of the road surface and base layer is required to restore connectivity.",
+  "operator_script": "നിങ്ങളുടെ പരാതി റോഡ്സ് & ഇൻഫ്രാസ്ട്രക്ചർ വകുപ്പിൽ ഫയൽ ചെയ്തു. ടിക്കറ്റ് നമ്പർ JV-81FB64C8 ആണ്. ഏഴ് ദിവസത്തിനുള്ളിൽ തുടർനടപടി അറിയിക്കും.",
+  "sla_deadline": "9/4/2026, 3:28:25 am (within 24h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 2.79,
+  "escalation_chain": [
+   "Ward Engineer",
+   "Junior Engineer",
+   "Assistant Engineer",
+   "Executive Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 103,
+    "ticket_id": "JV-81FB64C8",
+    "updated_at": "2026-04-07 21:58:25",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Roads & Infrastructure. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1043,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L1-unicode",
+    "voted_lang": "Malayalam",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1044,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Malayalam",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1045,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1046,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L4-franc(mal)",
+    "voted_lang": "Malayalam",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1047,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 74,
+    "weight": 3
+   },
+   {
+    "id": 1048,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Malayalam",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1049,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Malayalam",
+    "confidence": 99,
+    "weight": 6
+   },
+   {
+    "id": 1050,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Malayalam",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1051,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Malayalam",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1052,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Malayalam",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1053,
+    "ticket_id": "JV-81FB64C8",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Malayalam",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 104,
+  "ticket_id": "JV-35A5F4D3",
+  "created_at": "2026-04-07 21:58:28",
+  "created_at_ist": "8/4/2026, 3:28:28 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "અમારા વિસ્તારમાં વારંવાર વીજળી જાય છે, ફ્રિજ અને અન્ય ઉપકરણો બગડી રહ્યા છે",
+  "token_count": 13,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Gujarati",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Gujarati": 53.669999999999995,
+   "Hindi": 2.9699999999999998,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 13,
+   "coveredWords": 13,
+   "topLang": "Gujarati",
+   "topMatches": [
+    {
+     "word": "અમારા",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "વિસ્તારમાં",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "વારંવાર",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "વીજળી",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "જાય",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "છે",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ફ્રિજ",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "અને",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "અન્ય",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ઉપકરણો",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "બગડી",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "રહ્યા",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "છે",
+     "lang": "Gujarati",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Electricity & Power",
+  "official_dept_name": "State Electricity Distribution Company (DISCOM)",
+  "severity": "HIGH",
+  "severity_reason": "Frequent power outages causing damage to household appliances.",
+  "nodal_officer": "Executive Engineer, Power Distribution Circle",
+  "portal_to_log": "Urja Mitra Portal",
+  "reference_act": "Electricity Act, 2003",
+  "inter_dept": "None",
+  "formal_grievance": "The residents of the area are experiencing frequent and unscheduled power cuts, resulting in damage to refrigerators and other electrical appliances. The erratic supply is disrupting daily life and causing financial loss due to equipment failure. Immediate intervention is required to stabilize the electricity supply and prevent further damage. A thorough inspection and corrective action are requested.",
+  "operator_script": "તમારી ફરિયાદ નોંધાઈ ગઈ છે, ટિકિટ નંબર JV-35A5F4D3 છે. સાત દિવસમાં વીજ વિભાગ તરફથી કાર્યવાહી થશે.",
+  "sla_deadline": "8/4/2026, 9:28:28 am (within 6h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 2.84,
+  "escalation_chain": [
+   "Lineman",
+   "Junior Engineer",
+   "ADE",
+   "Divisional Engineer",
+   "Superintending Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 104,
+    "ticket_id": "JV-35A5F4D3",
+    "updated_at": "2026-04-07 21:58:28",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Electricity & Power. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1054,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L1-unicode",
+    "voted_lang": "Gujarati",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1055,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Gujarati",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1056,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1057,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L4-franc(guj)",
+    "voted_lang": "Gujarati",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1058,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 99,
+    "weight": 3
+   },
+   {
+    "id": 1059,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Gujarati",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1060,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Gujarati",
+    "confidence": 99,
+    "weight": 6
+   },
+   {
+    "id": 1061,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Gujarati",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1062,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Gujarati",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1063,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Gujarati",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1064,
+    "ticket_id": "JV-35A5F4D3",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Gujarati",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 105,
+  "ticket_id": "JV-FE7DCEE6",
+  "created_at": "2026-04-07 21:58:31",
+  "created_at_ist": "8/4/2026, 3:28:31 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "ਸਾਡੇ ਇਲਾਕੇ ਵਿੱਚ ਰਾਤ ਨੂੰ ਚੋਰੀਆਂ ਵਧ ਗਈਆਂ ਹਨ, ਪੁਲਿਸ ਪੈਟ੍ਰੋਲਿੰਗ ਬਿਲਕੁਲ ਨਹੀਂ ਹੈ",
+  "token_count": 14,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Punjabi",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Punjabi": 53.43,
+   "Hindi": 2.88,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 14,
+   "coveredWords": 14,
+   "topLang": "Punjabi",
+   "topMatches": [
+    {
+     "word": "ਸਾਡੇ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਇਲਾਕੇ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਵਿੱਚ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਰਾਤ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਨੂੰ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਚੋਰੀਆਂ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਵਧ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਗਈਆਂ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਹਨ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਪੁਲਿਸ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਪੈਟ੍ਰੋਲਿੰਗ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਬਿਲਕੁਲ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਨਹੀਂ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ਹੈ",
+     "lang": "Punjabi",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Police & Law Enforcement",
+  "official_dept_name": "District Police / State Police Department",
+  "severity": "HIGH",
+  "severity_reason": "Absence of police patrols is enabling a surge in nighttime thefts, undermining public safety.",
+  "nodal_officer": "Station House Officer",
+  "portal_to_log": "Police Citizen Portal",
+  "reference_act": "Indian Police Act 1861 & State Police Rules",
+  "inter_dept": "None",
+  "formal_grievance": "Residents report a sharp increase in nighttime thefts within the locality. There is an observed absence of police patrols during these hours, causing insecurity. Immediate restoration of visible police patrolling is requested to deter criminal activity and reassure citizens.",
+  "operator_script": "ਤੁਹਾਡੀ ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰ ਦਿੱਤੀ ਗਈ ਹੈ। ਤੁਹਾਡਾ ਟਿਕਟ ਨੰਬਰ JV-FE7DCEE6 ਹੈ। ਅਸੀਂ 7 ਦਿਨਾਂ ਵਿੱਚ ਕਾਰਵਾਈ ਦੀ ਜਾਣਕਾਰੀ ਦੇਵਾਂਗੇ।",
+  "sla_deadline": "8/4/2026, 5:28:31 am (within 2h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 3.37,
+  "escalation_chain": [
+   "Beat Officer",
+   "SHO",
+   "Circle Inspector",
+   "DSP",
+   "SP"
+  ],
+  "statusHistory": [
+   {
+    "id": 105,
+    "ticket_id": "JV-FE7DCEE6",
+    "updated_at": "2026-04-07 21:58:31",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Police & Law Enforcement. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1065,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L1-unicode",
+    "voted_lang": "Punjabi",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1066,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Punjabi",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1067,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1068,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L4-franc(pan)",
+    "voted_lang": "Punjabi",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1069,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 96,
+    "weight": 3
+   },
+   {
+    "id": 1070,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Punjabi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1071,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Punjabi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1072,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Punjabi",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1073,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Punjabi",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1074,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Punjabi",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1075,
+    "ticket_id": "JV-FE7DCEE6",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Punjabi",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 106,
+  "ticket_id": "JV-4E84984B",
+  "created_at": "2026-04-07 21:58:34",
+  "created_at_ist": "8/4/2026, 3:28:34 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "ہمارے محلے کی نالیاں بند ہیں اور گندا پانی سڑکوں پر بہہ رہا ہے، بہت بدبو آ رہی ہے",
+  "token_count": 19,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Urdu",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Urdu": 56.12,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 18,
+   "coveredWords": 18,
+   "topLang": "Urdu",
+   "topMatches": [
+    {
+     "word": "ہمارے",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "محلے",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "کی",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "نالیاں",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "بند",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ہیں",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "اور",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "گندا",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "پانی",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "سڑکوں",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "پر",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "بہہ",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "رہا",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ہے،",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "بہت",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "بدبو",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "رہی",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ہے",
+     "lang": "Urdu",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Municipal Solid Waste",
+  "official_dept_name": "Urban Local Body / Municipal Corporation",
+  "severity": "HIGH",
+  "severity_reason": "Blocked drains causing sewage overflow on roads pose public health hazard.",
+  "nodal_officer": "Sanitation Inspector",
+  "portal_to_log": "Swachhata-MoHUA",
+  "reference_act": "Municipal Solid Waste Management Rules 2016",
+  "inter_dept": "Water Supply & Sanitation",
+  "formal_grievance": "The drains in the locality are completely blocked, resulting in sewage water overflowing onto the streets. This has created an unbearable stench and a potential health hazard for residents. Immediate desilting and restoration of drainage flow are requested to prevent disease outbreak.",
+  "operator_script": "آپ کی شکایت درج کر دی گئی ہے۔ آپ کا ٹکٹ نمبر JV-4E84984B ہے۔ ہفتہ بھر میں مسئلہ حل کرنے کی کوشش کی جائے گی۔",
+  "sla_deadline": "8/4/2026, 3:28:34 pm (within 12h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 3.28,
+  "escalation_chain": [
+   "Safai Karmachari Supervisor",
+   "Sanitary Inspector",
+   "Health Officer",
+   "Commissioner"
+  ],
+  "statusHistory": [
+   {
+    "id": 106,
+    "ticket_id": "JV-4E84984B",
+    "updated_at": "2026-04-07 21:58:34",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Municipal Solid Waste. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1076,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L1-unicode",
+    "voted_lang": "Urdu",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1077,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Urdu",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1078,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1079,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L4-franc(urd)",
+    "voted_lang": "Urdu",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1080,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Urdu",
+    "confidence": 99,
+    "weight": 3
+   },
+   {
+    "id": 1081,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Urdu",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1082,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Urdu",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1083,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Urdu",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1084,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Urdu",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1085,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Urdu",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1086,
+    "ticket_id": "JV-4E84984B",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Urdu",
+    "confidence": 95,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 107,
+  "ticket_id": "JV-7EB400FA",
+  "created_at": "2026-04-07 21:58:38",
+  "created_at_ist": "8/4/2026, 3:28:38 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "The sewage drain near our school has been overflowing for two weeks, children are falling sick due to contamination",
+  "token_count": 19,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "English",
+  "language_confidence": 99,
+  "detection_method": "10-layer-fusion",
+  "active_layers": 10,
+  "language_scores": {
+   "English": 44.64
+  },
+  "word_analysis": {
+   "totalWords": 19,
+   "coveredWords": 4,
+   "topLang": "English",
+   "topMatches": [
+    {
+     "word": "the",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "sewage",
+     "lang": "English",
+     "method": "dict",
+     "score": 5
+    },
+    {
+     "word": "weeks",
+     "lang": "English",
+     "method": "dict",
+     "score": 5
+    },
+    {
+     "word": "to",
+     "lang": "Marathi",
+     "method": "dict",
+     "score": 8
+    }
+   ]
+  },
+  "department": "Water Supply & Sanitation",
+  "official_dept_name": "Department of Water Supply & Sanitation",
+  "severity": "HIGH",
+  "severity_reason": "Overflowing sewage for two weeks causing health hazard to school children.",
+  "nodal_officer": "Executive Engineer (Sewerage & Drainage)",
+  "portal_to_log": "Swachh Bharat MIS",
+  "reference_act": "Water (Prevention and Control of Pollution) Act, 1974",
+  "inter_dept": "Public Health & Hospitals",
+  "formal_grievance": "The sewage drain adjacent to the school premises has been overflowing for the past two weeks, resulting in contamination of the surrounding area. Students are reportedly falling ill due to exposure to the unsanitary conditions. Immediate intervention is required to prevent further health risks and ensure a safe learning environment.",
+  "operator_script": "Your grievance has been filed under ticket JV-7EB400FA with the Water Supply & Sanitation department. Our team will inspect and resolve the overflow within the next 7 days.",
+  "sla_deadline": "8/4/2026, 3:28:38 pm (within 12h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 3.19,
+  "escalation_chain": [
+   "Junior Engineer",
+   "Assistant Engineer",
+   "Executive Engineer",
+   "Superintending Engineer",
+   "Chief Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 107,
+    "ticket_id": "JV-7EB400FA",
+    "updated_at": "2026-04-07 21:58:38",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Water Supply & Sanitation. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1087,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L5-word-analysis",
+    "voted_lang": "English",
+    "confidence": 59,
+    "weight": 2
+   },
+   {
+    "id": 1088,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1089,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L4-franc(eng)",
+    "voted_lang": "English",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1090,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "English",
+    "confidence": 97,
+    "weight": 3
+   },
+   {
+    "id": 1091,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "English",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1092,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "English",
+    "confidence": 100,
+    "weight": 6
+   },
+   {
+    "id": 1093,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "English",
+    "confidence": 100,
+    "weight": 4
+   },
+   {
+    "id": 1094,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "English",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1095,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "English",
+    "confidence": 100,
+    "weight": 8
+   },
+   {
+    "id": 1096,
+    "ticket_id": "JV-7EB400FA",
+    "layer": "L14-mistral-large",
+    "voted_lang": "English",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 108,
+  "ticket_id": "JV-E37FE1DC",
+  "created_at": "2026-04-07 21:58:44",
+  "created_at_ist": "8/4/2026, 3:28:44 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "ଆମ ବିଦ୍ୟାଳୟରେ ଛାତ ଭାଙ୍ଗି ପଡ଼ୁଛି, ପିଲାମାନେ ବର୍ଷାରେ ଭିଜୁଛନ୍ତି, ଦୟାକରି ମରାମତି କରନ୍ତୁ",
+  "token_count": 11,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Odia",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Odia": 53.669999999999995,
+   "Hindi": 2.94,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 11,
+   "coveredWords": 11,
+   "topLang": "Odia",
+   "topMatches": [
+    {
+     "word": "ଆମ",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ବିଦ୍ୟାଳୟରେ",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ଛାତ",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ଭାଙ୍ଗି",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ପଡ଼ୁଛି",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ପିଲାମାନେ",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ବର୍ଷାରେ",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ଭିଜୁଛନ୍ତି",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ଦୟାକରି",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ମରାମତି",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "କରନ୍ତୁ",
+     "lang": "Odia",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Education",
+  "official_dept_name": "Department of School Education",
+  "severity": "HIGH",
+  "severity_reason": "Roof collapse endangers student safety and disrupts classes.",
+  "nodal_officer": "District Education Officer",
+  "portal_to_log": "MoE-SamagraShiksha",
+  "reference_act": "Right of Children to Free and Compulsory Education Act 2009",
+  "inter_dept": "None",
+  "formal_grievance": "The roof of the local school is collapsing and rainwater is drenching the students during classes, creating unsafe learning conditions. Immediate repair is requested to ensure student safety and continuity of education. The exact school name and location were not captured during intake.",
+  "operator_script": "ଆପଣଙ୍କ ଅଭିଯୋଗ ଦାଖଲ ହୋଇଛି। ଟିକେଟ୍ ନମ୍ବର: JV-E37FE1DC। ଆମେ ୭ ଦିନ ମଧ୍ୟରେ କାର୍ଯ୍ୟ କରିବୁ।",
+  "sla_deadline": "10/4/2026, 3:28:44 am (within 48h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 6.24,
+  "escalation_chain": [
+   "School HM",
+   "BEO",
+   "DIET Principal",
+   "DEO",
+   "Joint Director"
+  ],
+  "statusHistory": [
+   {
+    "id": 108,
+    "ticket_id": "JV-E37FE1DC",
+    "updated_at": "2026-04-07 21:58:44",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Education. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1097,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L1-unicode",
+    "voted_lang": "Odia",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1098,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Odia",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1099,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1100,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L4-franc(ori)",
+    "voted_lang": "Odia",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1101,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 98,
+    "weight": 3
+   },
+   {
+    "id": 1102,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Odia",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1103,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Odia",
+    "confidence": 99,
+    "weight": 6
+   },
+   {
+    "id": 1104,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Odia",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1105,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Odia",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1106,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Odia",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1107,
+    "ticket_id": "JV-E37FE1DC",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Odia",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 109,
+  "ticket_id": "JV-6394749F",
+  "created_at": "2026-04-07 21:58:51",
+  "created_at_ist": "8/4/2026, 3:28:51 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "మా colony లో water supply రోజుకి ఒక్క గంట మాత్రమే వస్తోంది, families చాలా suffer అవుతున్నారు",
+  "token_count": 14,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Telugu",
+  "language_confidence": 97,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Telugu": 51.18,
+   "Hindi": 2.88,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 14,
+   "coveredWords": 11,
+   "topLang": "Telugu",
+   "topMatches": [
+    {
+     "word": "మా",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "లో",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "water",
+     "lang": "English",
+     "method": "dict",
+     "score": 5
+    },
+    {
+     "word": "supply",
+     "lang": "English",
+     "method": "dict",
+     "score": 5
+    },
+    {
+     "word": "రోజుకి",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ఒక్క",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "గంట",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "మాత్రమే",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "వస్తోంది",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "చాలా",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "అవుతున్నారు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Water Supply & Sanitation",
+  "official_dept_name": "Department of Water Supply & Sanitation",
+  "severity": "HIGH",
+  "severity_reason": "Severe water shortage affecting multiple families with only one hour of supply per day.",
+  "nodal_officer": "Executive Engineer, Water Supply & Sanitation Department",
+  "portal_to_log": "JanVaani Water Portal",
+  "reference_act": "Water (Prevention and Control of Pollution) Act, 1974",
+  "inter_dept": "None",
+  "formal_grievance": "Residents of the colony are receiving water supply for only one hour per day, causing significant hardship to numerous families. The inadequate supply is disrupting daily life and essential household activities. Immediate intervention is required to restore normal water supply to the area. The situation demands urgent attention to prevent further distress among the affected residents.",
+  "operator_script": "మీ grievance నమోదు చేసాము. మీ ticket నంబర్ JV-6394749F. 7 రోజుల్లో సమస్య పరిష్కరిస్తామని హామీ ఇస్తున్నాము.",
+  "sla_deadline": "8/4/2026, 3:28:51 pm (within 12h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 7.33,
+  "escalation_chain": [
+   "Junior Engineer",
+   "Assistant Engineer",
+   "Executive Engineer",
+   "Superintending Engineer",
+   "Chief Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 109,
+    "ticket_id": "JV-6394749F",
+    "updated_at": "2026-04-07 21:58:51",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Water Supply & Sanitation. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1108,
+    "ticket_id": "JV-6394749F",
+    "layer": "L1-unicode",
+    "voted_lang": "Telugu",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1109,
+    "ticket_id": "JV-6394749F",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Telugu",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1110,
+    "ticket_id": "JV-6394749F",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1111,
+    "ticket_id": "JV-6394749F",
+    "layer": "L4-franc(tel)",
+    "voted_lang": "Telugu",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1112,
+    "ticket_id": "JV-6394749F",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 96,
+    "weight": 3
+   },
+   {
+    "id": 1113,
+    "ticket_id": "JV-6394749F",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Telugu",
+    "confidence": 80,
+    "weight": 6
+   },
+   {
+    "id": 1114,
+    "ticket_id": "JV-6394749F",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Telugu",
+    "confidence": 90,
+    "weight": 6
+   },
+   {
+    "id": 1115,
+    "ticket_id": "JV-6394749F",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Telugu",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1116,
+    "ticket_id": "JV-6394749F",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Telugu",
+    "confidence": 98,
+    "weight": 9
+   },
+   {
+    "id": 1117,
+    "ticket_id": "JV-6394749F",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Telugu",
+    "confidence": 95,
+    "weight": 8
+   },
+   {
+    "id": 1118,
+    "ticket_id": "JV-6394749F",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Telugu",
+    "confidence": 90,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 110,
+  "ticket_id": "JV-8F0E46A2",
+  "created_at": "2026-04-07 21:59:00",
+  "created_at_ist": "8/4/2026, 3:29:00 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "hamari colony mein streetlights kharab hain, raat ko ladies ghar se bahar niklne mein darte hain",
+  "token_count": 16,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Hindi",
+  "language_confidence": 97,
+  "detection_method": "10-layer-fusion",
+  "active_layers": 10,
+  "language_scores": {
+   "Hindi": 42.47,
+   "German": 0.52
+  },
+  "word_analysis": {
+   "totalWords": 16,
+   "coveredWords": 10,
+   "topLang": "Hindi",
+   "topMatches": [
+    {
+     "word": "hamari",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "mein",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "kharab",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "hain",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "raat",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "ko",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "ghar",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "se",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "mein",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "hain",
+     "lang": "Hindi",
+     "method": "dict",
+     "score": 7
+    },
+    {
+     "word": "[phonetic:Hindi]",
+     "lang": "Hindi",
+     "method": "phonetic",
+     "score": 9.6
+    }
+   ]
+  },
+  "department": "Electricity & Power",
+  "official_dept_name": "State Electricity Distribution Company (DISCOM)",
+  "severity": "HIGH",
+  "severity_reason": "Non-functional streetlights create safety risks for women after dark.",
+  "nodal_officer": "Executive Engineer (Street-lighting Division)",
+  "portal_to_log": "Centralized Grievance Redress and Monitoring System (CGRMS)",
+  "reference_act": "Electricity Act 2003 (Section 166 – duty to maintain supply)",
+  "inter_dept": "None",
+  "formal_grievance": "Streetlights in the colony are not functioning, causing darkness at night and making it unsafe for women to step outside. The outage poses security concerns and hampers routine movement after sunset. Immediate repair and restoration of illumination are requested to ensure public safety.",
+  "operator_script": "आपकी शिकायत दर्ज कर दी गई है। आपका टिकट नंबर JV-8F0E46A2 है। सात दिनों के भीतर स्ट्रीट लाइट ठीक कराई जाएगी।",
+  "sla_deadline": "8/4/2026, 9:29:00 am (within 6h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 8.24,
+  "escalation_chain": [
+   "Lineman",
+   "Junior Engineer",
+   "ADE",
+   "Divisional Engineer",
+   "Superintending Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 110,
+    "ticket_id": "JV-8F0E46A2",
+    "updated_at": "2026-04-07 21:59:00",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Electricity & Power. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1119,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Hindi",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1120,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L3-ngram",
+    "voted_lang": "Hindi",
+    "confidence": 58,
+    "weight": 1
+   },
+   {
+    "id": 1121,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L4-franc(deu)",
+    "voted_lang": "German",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1122,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 75,
+    "weight": 3
+   },
+   {
+    "id": 1123,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Hindi",
+    "confidence": 90,
+    "weight": 6
+   },
+   {
+    "id": 1124,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1125,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1126,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 9
+   },
+   {
+    "id": 1127,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 8
+   },
+   {
+    "id": 1128,
+    "ticket_id": "JV-8F0E46A2",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 111,
+  "ticket_id": "JV-C9BF5D16",
+  "created_at": "2026-04-07 21:59:08",
+  "created_at_ist": "8/4/2026, 3:29:08 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "எங்கள் area-ல bus service ரொம்ப irregular ஆ இருக்கு, students school-க்கு late ஆ போறாங்க",
+  "token_count": 13,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Tamil",
+  "language_confidence": 96,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Tamil": 50.660000000000004,
+   "Hindi": 2.37,
+   "English": 0.75
+  },
+  "word_analysis": {
+   "totalWords": 11,
+   "coveredWords": 4,
+   "topLang": "Tamil",
+   "topMatches": [
+    {
+     "word": "எங்கள்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ரொம்ப",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "இருக்கு",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "போறாங்க",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Transport & Traffic",
+  "official_dept_name": "State Transport Department / Traffic Police",
+  "severity": "MEDIUM",
+  "severity_reason": "Irregular bus service causing students to be late for school, disrupting education.",
+  "nodal_officer": "District Transport Manager",
+  "portal_to_log": "e-Gov Transport Portal",
+  "reference_act": "Motor Vehicles Act, 1988",
+  "inter_dept": "Education",
+  "formal_grievance": "The bus service in the area is highly irregular, causing significant inconvenience to students who are frequently late to school. The lack of reliable public transport is affecting daily schedules and educational attendance. Immediate intervention is required to ensure timely and consistent bus operations. The issue has persisted without resolution despite repeated complaints.",
+  "operator_script": "உங்கள் புகார் Transport & Traffic துறையில் பதிவு செய்யப்பட்டுள்ளது. உங்கள் டிக்கெட் எண் JV-C9BF5D16 ஆகும். ஏழு நாட்களுக்குள் நடவடிக்கை எடுக்கப்படும்.",
+  "sla_deadline": "9/4/2026, 3:29:08 am (within 24h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 8.27,
+  "escalation_chain": [
+   "Traffic Constable",
+   "Traffic SI",
+   "Traffic Inspector",
+   "Traffic DSP",
+   "SP Traffic"
+  ],
+  "statusHistory": [
+   {
+    "id": 111,
+    "ticket_id": "JV-C9BF5D16",
+    "updated_at": "2026-04-07 21:59:08",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Transport & Traffic. Severity: MEDIUM.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1129,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L1-unicode",
+    "voted_lang": "Tamil",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1130,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Tamil",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1131,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1132,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L4-franc-unknown(ron)",
+    "voted_lang": "English",
+    "confidence": 35,
+    "weight": 1
+   },
+   {
+    "id": 1133,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 79,
+    "weight": 3
+   },
+   {
+    "id": 1134,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Tamil",
+    "confidence": 80,
+    "weight": 6
+   },
+   {
+    "id": 1135,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Tamil",
+    "confidence": 90,
+    "weight": 6
+   },
+   {
+    "id": 1136,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Tamil",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1137,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Tamil",
+    "confidence": 98,
+    "weight": 9
+   },
+   {
+    "id": 1138,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Tamil",
+    "confidence": 95,
+    "weight": 8
+   },
+   {
+    "id": 1139,
+    "ticket_id": "JV-C9BF5D16",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Tamil",
+    "confidence": 90,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 112,
+  "ticket_id": "JV-2B61FBAC",
+  "created_at": "2026-04-07 21:59:16",
+  "created_at_ist": "8/4/2026, 3:29:16 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "ನಮ್ಮ area ನಲ್ಲಿ government hospital ನಲ್ಲಿ medicines stock ಇಲ್ಲ, patients suffer ಆಗ್ತಿದ್ದಾರೆ",
+  "token_count": 12,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Kannada",
+  "language_confidence": 95,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Kannada": 50.39,
+   "Hindi": 2.88,
+   "Spanish": 0.52,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 12,
+   "coveredWords": 7,
+   "topLang": "Kannada",
+   "topMatches": [
+    {
+     "word": "ನಮ್ಮ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ನಲ್ಲಿ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "government",
+     "lang": "English",
+     "method": "dict",
+     "score": 5
+    },
+    {
+     "word": "hospital",
+     "lang": "Telugu",
+     "method": "dict",
+     "score": 8
+    },
+    {
+     "word": "ನಲ್ಲಿ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ಇಲ್ಲ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ಆಗ್ತಿದ್ದಾರೆ",
+     "lang": "Kannada",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Public Health & Hospitals",
+  "official_dept_name": "District Health & Family Welfare Department",
+  "severity": "HIGH",
+  "severity_reason": "Essential medicines unavailable in government hospital causing patient suffering.",
+  "nodal_officer": "District Health Officer",
+  "portal_to_log": "eJanaspandana",
+  "reference_act": "Karnataka Private Medical Establishments Act, 2017",
+  "inter_dept": "None",
+  "formal_grievance": "The government hospital in the area is experiencing a shortage of essential medicines, resulting in significant hardship for patients seeking treatment. Citizens are being turned away or forced to purchase medicines from private pharmacies, creating financial burden. Immediate restocking of medicines is required to ensure continuity of healthcare services.",
+  "operator_script": "ನಿಮ್ಮ ದೂರು ಯಶಸ್ವಿಯಾಗಿ ದಾಖಲಿಸಲಾಗಿದೆ. ಟಿಕೆಟ್ ಸಂಖ್ಯೆ JV-2B61FBAC. ಏಳು ದಿನಗಳಲ್ಲಿ ಔಷಧ ಪೂರೈಕೆ ಸರಿಪಡಿಸಲಾಗುವುದು.",
+  "sla_deadline": "8/4/2026, 7:29:16 am (within 4h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 8.21,
+  "escalation_chain": [
+   "ASHA/ANM",
+   "PHC Medical Officer",
+   "CHC In-charge",
+   "Civil Surgeon",
+   "CMO"
+  ],
+  "statusHistory": [
+   {
+    "id": 112,
+    "ticket_id": "JV-2B61FBAC",
+    "updated_at": "2026-04-07 21:59:16",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Public Health & Hospitals. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1140,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L1-unicode",
+    "voted_lang": "Kannada",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1141,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Kannada",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1142,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1143,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L4-franc(spa)",
+    "voted_lang": "Spanish",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1144,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 96,
+    "weight": 3
+   },
+   {
+    "id": 1145,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Kannada",
+    "confidence": 80,
+    "weight": 6
+   },
+   {
+    "id": 1146,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Kannada",
+    "confidence": 90,
+    "weight": 6
+   },
+   {
+    "id": 1147,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Kannada",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1148,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Kannada",
+    "confidence": 95,
+    "weight": 9
+   },
+   {
+    "id": 1149,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Kannada",
+    "confidence": 95,
+    "weight": 8
+   },
+   {
+    "id": 1150,
+    "ticket_id": "JV-2B61FBAC",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Kannada",
+    "confidence": 90,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 113,
+  "ticket_id": "JV-F3F100F4",
+  "created_at": "2026-04-07 21:59:24",
+  "created_at_ist": "8/4/2026, 3:29:24 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "আমাদের main road এ একটা বড় pothole আছে, গতকাল একটি auto accident হয়েছে",
+  "token_count": 13,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Bengali",
+  "language_confidence": 95,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Bengali": 36.02,
+   "Assamese": 13.94,
+   "Hindi": 2.88,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 12,
+   "coveredWords": 10,
+   "topLang": "Assamese",
+   "topMatches": [
+    {
+     "word": "আমাদের",
+     "lang": "Assamese",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "main",
+     "lang": "Nepali",
+     "method": "prefix:ma",
+     "score": 4.2
+    },
+    {
+     "word": "road",
+     "lang": "Telugu",
+     "method": "dict",
+     "score": 8
+    },
+    {
+     "word": "একটা",
+     "lang": "Assamese",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "বড়",
+     "lang": "Assamese",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "pothole",
+     "lang": "English",
+     "method": "dict",
+     "score": 5
+    },
+    {
+     "word": "আছে",
+     "lang": "Assamese",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "গতকাল",
+     "lang": "Assamese",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "একটি",
+     "lang": "Assamese",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "হয়েছে",
+     "lang": "Assamese",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Roads & Infrastructure",
+  "official_dept_name": "Public Works Department / Municipal Corporation",
+  "severity": "HIGH",
+  "severity_reason": "Large pothole on main road already caused an auto accident, posing ongoing traffic risk.",
+  "nodal_officer": "Executive Engineer, Roads Division",
+  "portal_to_log": "eSwachhata",
+  "reference_act": "Indian Roads Congress (IRC) Maintenance Code",
+  "inter_dept": "None",
+  "formal_grievance": "A large pothole on the main road has been reported, which caused an auto-rickshaw accident yesterday. The hazard remains unrepaired, endangering all road users. Immediate patching and safety signage are requested to prevent further accidents.",
+  "operator_script": "আপোনাৰ অভিযোগ ৰাস্তা বিভাগত দাখিল কৰা হ’ল, টিকেট নম্বৰ JV-F3F100F4। আমি ৭ দিনৰ ভিতৰত সমাধান কৰাৰ প্ৰতিশ্ৰুতি দিছোঁ।",
+  "sla_deadline": "9/4/2026, 3:29:24 am (within 24h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 8.03,
+  "escalation_chain": [
+   "Ward Engineer",
+   "Junior Engineer",
+   "Assistant Engineer",
+   "Executive Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 113,
+    "ticket_id": "JV-F3F100F4",
+    "updated_at": "2026-04-07 21:59:24",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Roads & Infrastructure. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1151,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L1-unicode",
+    "voted_lang": "Assamese",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1152,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Assamese",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1153,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1154,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L4-franc(ben)",
+    "voted_lang": "Bengali",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1155,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 96,
+    "weight": 3
+   },
+   {
+    "id": 1156,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Bengali",
+    "confidence": 80,
+    "weight": 6
+   },
+   {
+    "id": 1157,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Bengali",
+    "confidence": 80,
+    "weight": 6
+   },
+   {
+    "id": 1158,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Bengali",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1159,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Bengali",
+    "confidence": 95,
+    "weight": 9
+   },
+   {
+    "id": 1160,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Bengali",
+    "confidence": 95,
+    "weight": 8
+   },
+   {
+    "id": 1161,
+    "ticket_id": "JV-F3F100F4",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Bengali",
+    "confidence": 85,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 114,
+  "ticket_id": "JV-BE6BEACF",
+  "created_at": "2026-04-07 21:59:33",
+  "created_at_ist": "8/4/2026, 3:29:33 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "गांव के सरकारी स्कूल में शिक्षक नहीं आते, बच्चों की पढ़ाई बर्बाद हो रही है",
+  "token_count": 15,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Hindi",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Hindi": 56.12,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 15,
+   "coveredWords": 15,
+   "topLang": "Hindi",
+   "topMatches": [
+    {
+     "word": "गांव",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "के",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "सरकारी",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "स्कूल",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "में",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "शिक्षक",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "नहीं",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "आते",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "बच्चों",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "की",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "पढ़ाई",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "बर्बाद",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "हो",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "रही",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "है",
+     "lang": "Hindi",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Education",
+  "official_dept_name": "Department of School Education",
+  "severity": "HIGH",
+  "severity_reason": "Teacher absenteeism is causing major disruption to children's education.",
+  "nodal_officer": "District Education Officer",
+  "portal_to_log": "Samagra Shiksha Abhiyan Portal",
+  "reference_act": "Right of Children to Free and Compulsory Education Act, 2009",
+  "inter_dept": "None",
+  "formal_grievance": "The government primary school in the village is experiencing prolonged teacher absenteeism, resulting in complete disruption of classes and academic loss to enrolled children. Students are attending but no instruction is taking place, violating the Right to Education norms. Immediate deployment of regular teachers is required to restore learning. The village location needs to be captured for targeted intervention.",
+  "operator_script": "आपकी शिकायत Education विभाग में दर्ज कर दी गई है। टिकट नंबर JV-BE6BEACF है। सात दिन में शिक्षक की उपस्थिति सुनिश्चित कराई जाएगी।",
+  "sla_deadline": "10/4/2026, 3:29:33 am (within 48h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 8.39,
+  "escalation_chain": [
+   "School HM",
+   "BEO",
+   "DIET Principal",
+   "DEO",
+   "Joint Director"
+  ],
+  "statusHistory": [
+   {
+    "id": 114,
+    "ticket_id": "JV-BE6BEACF",
+    "updated_at": "2026-04-07 21:59:33",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Education. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1162,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L1-unicode",
+    "voted_lang": "Hindi",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1163,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Hindi",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1164,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1165,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L4-franc(hin)",
+    "voted_lang": "Hindi",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1166,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 99,
+    "weight": 3
+   },
+   {
+    "id": 1167,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1168,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1169,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1170,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Hindi",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1171,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Hindi",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1172,
+    "ticket_id": "JV-BE6BEACF",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Hindi",
+    "confidence": 95,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 115,
+  "ticket_id": "JV-ECCA1C06",
+  "created_at": "2026-04-07 21:59:41",
+  "created_at_ist": "8/4/2026, 3:29:41 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "మా వీధిలో మురుగునీరు రోడ్డు మీద పారుతోంది, దోమలు విపరీతంగా పెరిగాయి, ఆరోగ్య సమస్యలు వస్తున్నాయి",
+  "token_count": 12,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Telugu",
+  "language_confidence": 99,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Telugu": 53.669999999999995,
+   "Hindi": 1.59,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 12,
+   "coveredWords": 12,
+   "topLang": "Telugu",
+   "topMatches": [
+    {
+     "word": "మా",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "వీధిలో",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "మురుగునీరు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "రోడ్డు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "మీద",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "పారుతోంది",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "దోమలు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "విపరీతంగా",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "పెరిగాయి",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ఆరోగ్య",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "సమస్యలు",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "వస్తున్నాయి",
+     "lang": "Telugu",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Water Supply & Sanitation",
+  "official_dept_name": "Department of Water Supply & Sanitation",
+  "severity": "HIGH",
+  "severity_reason": "Sewage overflow on road creates public health hazard and mosquito breeding ground.",
+  "nodal_officer": "Executive Engineer, Urban Water Supply & Sewerage Circle",
+  "portal_to_log": "JalSakthi Portal",
+  "reference_act": "Water (Prevention & Control of Pollution) Act, 1974",
+  "inter_dept": "Municipal Solid Waste",
+  "formal_grievance": "Sewage water is overflowing onto the road in the citizen’s street, causing severe mosquito infestation and health problems. The stagnant wastewater poses a public health risk and requires immediate desilting and repair of the sewer line. The exact location was not captured during intake.",
+  "operator_script": "మీ ఫిర్యాదు నమోదు చేశాము. టికెట్ నంబర్ JV-ECCA1C06. 7 రోజుల్లో స్పందన వస్తుంది.",
+  "sla_deadline": "8/4/2026, 3:29:41 pm (within 12h)",
+  "sla_status": "OPEN",
+  "last_updated_at": null,
+  "last_updated_by": null,
+  "processing_seconds": 8.04,
+  "escalation_chain": [
+   "Junior Engineer",
+   "Assistant Engineer",
+   "Executive Engineer",
+   "Superintending Engineer",
+   "Chief Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 115,
+    "ticket_id": "JV-ECCA1C06",
+    "updated_at": "2026-04-07 21:59:41",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Water Supply & Sanitation. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1173,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L1-unicode",
+    "voted_lang": "Telugu",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1174,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Telugu",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1175,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1176,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L4-franc(tel)",
+    "voted_lang": "Telugu",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1177,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 53,
+    "weight": 3
+   },
+   {
+    "id": 1178,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Telugu",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1179,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Telugu",
+    "confidence": 99,
+    "weight": 6
+   },
+   {
+    "id": 1180,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Telugu",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1181,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Telugu",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1182,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Telugu",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1183,
+    "ticket_id": "JV-ECCA1C06",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Telugu",
+    "confidence": 99,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ },
+ {
+  "id": 116,
+  "ticket_id": "JV-E3F83D61",
+  "created_at": "2026-04-07 21:59:50",
+  "created_at_ist": "8/4/2026, 3:29:50 am",
+  "citizen_name": null,
+  "citizen_phone": null,
+  "raw_text": "எங்கள் கிராமத்தில் ட்ரான்ஸ்பார்மர் கொளுத்திவிட்டது, இரண்டு நாட்களாக மின்சாரம் இல்லை",
+  "token_count": 8,
+  "latitude": null,
+  "longitude": null,
+  "full_address": null,
+  "city": null,
+  "district": null,
+  "state": null,
+  "pincode": null,
+  "detected_language": "Tamil",
+  "language_confidence": 97,
+  "detection_method": "11-layer-fusion",
+  "active_layers": 11,
+  "language_scores": {
+   "Tamil": 53.15,
+   "Hindi": 1.3800000000000001,
+   "English": 0.4
+  },
+  "word_analysis": {
+   "totalWords": 8,
+   "coveredWords": 8,
+   "topLang": "Tamil",
+   "topMatches": [
+    {
+     "word": "எங்கள்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "கிராமத்தில்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "ட்ரான்ஸ்பார்மர்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "கொளுத்திவிட்டது",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "இரண்டு",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "நாட்களாக",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "மின்சாரம்",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    },
+    {
+     "word": "இல்லை",
+     "lang": "Tamil",
+     "method": "unicode",
+     "score": 10
+    }
+   ]
+  },
+  "department": "Electricity & Power",
+  "official_dept_name": "State Electricity Distribution Company (DISCOM)",
+  "severity": "HIGH",
+  "severity_reason": "Complete power outage for two days affecting entire village.",
+  "nodal_officer": "Executive Engineer, Distribution",
+  "portal_to_log": "UBEJN Power Portal",
+  "reference_act": "Electricity Act 2003",
+  "inter_dept": "None",
+  "formal_grievance": "The transformer in the village has burnt out, resulting in a total loss of electricity supply for the past two days. Residents are unable to carry out daily activities and essential services are disrupted. Immediate restoration of power and replacement of the damaged transformer is requested.",
+  "operator_script": "உங்கள் மின்சார புகார் பதிவு செய்யப்பட்டுள்ளது. டிக்கெட் எண்: JV-E3F83D61. ஏழு நாட்களுக்குள் பிரச்சனை தீர்க்கப்படும்.",
+  "sla_deadline": "8/4/2026, 9:29:50 am (within 6h)",
+  "sla_status": "ESCALATED",
+  "last_updated_at": "8/4/2026, 3:33:51 am",
+  "last_updated_by": "admin",
+  "processing_seconds": 9.06,
+  "escalation_chain": [
+   "Lineman",
+   "Junior Engineer",
+   "ADE",
+   "Divisional Engineer",
+   "Superintending Engineer"
+  ],
+  "statusHistory": [
+   {
+    "id": 116,
+    "ticket_id": "JV-E3F83D61",
+    "updated_at": "2026-04-07 21:59:50",
+    "status": "OPEN",
+    "note": "Ticket filed via operator portal. Dept: Electricity & Power. Severity: HIGH.",
+    "updated_by": "system",
+    "is_public": 1
+   }
+  ],
+  "languageVotes": [
+   {
+    "id": 1184,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L1-unicode",
+    "voted_lang": "Tamil",
+    "confidence": 100,
+    "weight": 10
+   },
+   {
+    "id": 1185,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L5-word-analysis",
+    "voted_lang": "Tamil",
+    "confidence": 97,
+    "weight": 2
+   },
+   {
+    "id": 1186,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L3-ngram",
+    "voted_lang": "English",
+    "confidence": 40,
+    "weight": 1
+   },
+   {
+    "id": 1187,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L4-franc(tam)",
+    "voted_lang": "Tamil",
+    "confidence": 52,
+    "weight": 1
+   },
+   {
+    "id": 1188,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L11-hf-xlm-roberta",
+    "voted_lang": "Hindi",
+    "confidence": 46,
+    "weight": 3
+   },
+   {
+    "id": 1189,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L6-groq-llama4-scout",
+    "voted_lang": "Tamil",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1190,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L7-groq-llama3.3-70b",
+    "voted_lang": "Tamil",
+    "confidence": 95,
+    "weight": 6
+   },
+   {
+    "id": 1191,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L8-groq-llama3.1-8b",
+    "voted_lang": "Tamil",
+    "confidence": 95,
+    "weight": 4
+   },
+   {
+    "id": 1192,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L12-kimi-k2-instruct",
+    "voted_lang": "Tamil",
+    "confidence": 100,
+    "weight": 9
+   },
+   {
+    "id": 1193,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L13-qwen3-32b",
+    "voted_lang": "Tamil",
+    "confidence": 98,
+    "weight": 8
+   },
+   {
+    "id": 1194,
+    "ticket_id": "JV-E3F83D61",
+    "layer": "L14-mistral-large",
+    "voted_lang": "Tamil",
+    "confidence": 95,
+    "weight": 7
+   }
+  ],
+  "wordDetections": []
+ }
+]
