@@ -1115,6 +1115,11 @@ export default function App() {
                     <span style={{ fontSize:12, color:"#fca5a5", fontWeight:600 }}>{t(uiLang,"locationMandatory")}</span>
                   </div>
                 )}
+                {!location && !isFetchingLoc && (
+                  <button type="button" onClick={() => { setLocation("13.6288,79.4192"); setLocationLabel("Tirupati (sample)"); }} style={{ ...S.auxBtn, marginTop:10 }}>
+                    <MapPin size={14} style={{marginRight:4}} />Use a sample location (demo)
+                  </button>
+                )}
                 <div style={{ marginTop:10 }}>
                   <input type="file" id="ev-upload" style={{ display:"none" }} onChange={e => {
                     const file = e.target.files?.[0]; if (!file) return;
