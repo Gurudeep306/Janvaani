@@ -17,6 +17,7 @@ let franc;
     }
 })();
 const Database = require("better-sqlite3");
+const { synthesizeWithRules } = require("./rules");
 const app = express();
 app.use(cors());
 app.use((req, res, next) => {
@@ -33,17 +34,11 @@ const REQUIRED_KEYS = {
 };
 const missing = Object.entries(REQUIRED_KEYS).filter(([, v]) => !v).map(([k]) => k);
 if (missing.length) {
-    console.error(`\n❌ Missing env vars: ${missing.join(", ")}\n`);
-    process.exit(1);
+    console.warn(`\n⚠️  Missing env vars: ${missing.join(", ")}. Those AI layers are off; the built-in rules are used instead.\n`);
 }
-const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
-const hf   = new HfInference(process.env.HUGGINGFACE_TOKEN);
-console.log("✅ L12 Kimi-K2-Instruct (Groq free tier)");
-console.log("✅ L13 Qwen3-32B        (Groq free tier)");
-console.log("✅ L6  Llama-4-Scout     (Groq free tier)");
-console.log("✅ L7  Llama-3.3-70B     (Groq free tier)");
-console.log("✅ L11 HuggingFace XLM-RoBERTa");
-const DB_PATH = path.join(__dirname, "janvaani.db");
+const groq = process.env.GROQ_API_KEY      ? new Groq({ apiKey: process.env.GROQ_API_KEY }) : null;
+const hf   = process.env.HUGGINGFACE_TOKEN ? new HfInference(process.env.HUGGINGFACE_TOKEN) : null;
+const DB_PATH = process.env.DB_PATH || path.join(__dirname, "janvaani.db");
 const db      = new Database(DB_PATH);
 db.pragma("journal_mode = WAL");
 db.pragma("foreign_keys = ON");
@@ -460,10 +455,29 @@ function detectFranc(text) {
         return { language: "English", confidence: 35, method: `L4-franc-unknown(${code})`, weight: 1 };
     } catch { return null; }
 }
+// All models run on Groq. "options" holds the settings that differ per model family.
 const GROQ_MODELS = [
-    { id: "meta-llama/llama-4-scout-17b-16e-instruct", label: "L6-groq-llama4-scout", weight: 6 },
-    { id: "llama-3.3-70b-versatile",                   label: "L7-groq-llama3.3-70b", weight: 6 },
+    { id: "openai/gpt-oss-120b", label: "L12-gpt-oss-120b", weight: 9, options: { reasoning_effort: "low" } },
+    { id: "qwen/qwen3.8-27b",    label: "L13-qwen3.8-27b",  weight: 8, options: { reasoning_effort: "none", reasoning_format: "hidden" } },
+    { id: "openai/gpt-oss-20b",  label: "L6-gpt-oss-20b",   weight: 6, options: { reasoning_effort: "low" } },
 ];
+async function askGroq(model, system, user, { temperature, maxTokens, timeoutMs }) {
+    const res = await withTimeout(
+        groq.chat.completions.create({
+            model: model.id,
+            response_format: { type: "json_object" },
+            temperature,
+            max_completion_tokens: maxTokens,
+            ...model.options,
+            messages: [
+                { role: "system", content: system },
+                { role: "user",   content: user },
+            ],
+        }),
+        timeoutMs, model.label
+    );
+    return res.choices[0]?.message?.content || "";
+}
 function buildLangPrompt(text) {
     return `Identify the PRIMARY language in this text. The text may be in ANY language worldwide, including code-mixed (multiple languages mixed together) and romanised/transliterated text.
 Output ONLY valid JSON.
@@ -507,34 +521,25 @@ function parseAIResponse(raw = "") {
     parsed.confidence = Math.min(100, Math.max(0, Number(parsed.confidence) || 68));
     return parsed;
 }
-// ╔══════════════════════════════════════════════════════════════════╗
-// ║  🤖 LLM CALL #1 — GROQ GENERIC MODEL (Language Detection)      ║
-// ║  Used for: Llama-4-Scout, Llama-3.3-70B                         ║
-// ║  Provider: Groq (free tier)                                     ║
-// ╚══════════════════════════════════════════════════════════════════╝
-async function detectGroqModel(modelId, label, weight, text, delayMs = 0) {
+// Asks one Groq model which language the text is in.
+async function detectGroqModel(model, text, delayMs = 0) {
+    if (!groq) return null;
     if (delayMs > 0) await new Promise(r => setTimeout(r, delayMs));
     try {
-        const res = await withTimeout(
-            groq.chat.completions.create({  // <--- 🔥 LLM CALL: Groq API
-                model: modelId, response_format: { type: "json_object" },
-                temperature: 0.05, max_tokens: 120,
-                messages: [
-                    { role: "system", content: "You are a multilingual language identification expert supporting all world languages including all 22 Indian scheduled languages, code-mixed text, and romanised/transliterated input. Output only valid JSON." },
-                    { role: "user",   content: buildLangPrompt(text) },
-                ],
-            }),
-            10000, label
+        const raw = await askGroq(
+            model,
+            "You are a multilingual language identification expert supporting all world languages including all 22 Indian scheduled languages, code-mixed text, and romanised/transliterated input. Output only valid JSON.",
+            buildLangPrompt(text),
+            { temperature: 0.05, maxTokens: 1024, timeoutMs: 15000 }
         );
-        const data = parseAIResponse(res.choices[0].message.content);
+        const data = parseAIResponse(raw);
         if (data) {
-            console.log(`    ${label} ✅ ${data.language} (${data.confidence}%)`);
-            return { ...data, method: label, weight };
+            console.log(`    ${model.label} ✅ ${data.language} (${data.confidence}%)`);
+            return { ...data, method: model.label, weight: model.weight };
         }
-    } catch (e) { console.log(`    ${label} ❌ ${e.message.slice(0, 70)}`); }
+    } catch (e) { console.log(`    ${model.label} ❌ ${e.message.slice(0, 70)}`); }
     return null;
 }
-// ╚══════════════════════════════════════════════════════════════════╝
 const HF_LANG_MAP = {
     hi:"Hindi",te:"Telugu",ta:"Tamil",kn:"Kannada",ml:"Malayalam",
     bn:"Bengali",gu:"Gujarati",pa:"Punjabi",or:"Odia",ur:"Urdu",mr:"Marathi",
@@ -563,6 +568,7 @@ const HF_LANG_MAP = {
 // ║  Provider: HuggingFace Inference API  |  Weight: 3              ║
 // ╚══════════════════════════════════════════════════════════════════╝
 async function detectHuggingFace(text) {
+    if (!hf) return null;
     try {
         const result = await withTimeout(
             hf.textClassification({ model: "papluca/xlm-roberta-base-language-detection", inputs: text.slice(0, 256) }),  // <--- 🔥 LLM CALL: HuggingFace API
@@ -577,66 +583,6 @@ async function detectHuggingFace(text) {
             return { language: lang, confidence: conf, method: "L11-hf-xlm-roberta", weight: 3 };
         }
     } catch (e) { console.log(`    HuggingFace ❌ ${e.message.slice(0, 70)}`); }
-    return null;
-}
-// ╚══════════════════════════════════════════════════════════════════╝
-// ╔══════════════════════════════════════════════════════════════════╗
-// ║  🤖 LLM CALL #3 — KIMI-K2-INSTRUCT (Language Detection)        ║
-// ║  Model: moonshotai/kimi-k2-instruct via Groq                   ║
-// ║  Provider: Groq (free tier)  |  Weight: 9 (HIGHEST)            ║
-// ╚══════════════════════════════════════════════════════════════════╝
-async function detectClaude(text) {
-    try {
-        const res = await withTimeout(
-            groq.chat.completions.create({  // <--- 🔥 LLM CALL: Kimi-K2 via Groq
-                model: "moonshotai/kimi-k2-instruct",
-                response_format: { type: "json_object" },
-                temperature: 0.05,
-                max_tokens: 200,
-                messages: [
-                    { role: "system", content: "You are a multilingual language identification expert. Output only valid JSON." },
-                    { role: "user",   content: buildLangPrompt(text) },
-                ],
-            }),
-            15000, "Kimi-K2"
-        );
-        const raw = res.choices[0]?.message?.content || "";
-        const data = parseAIResponse(raw);
-        if (data) {
-            console.log(`    L12 Kimi-K2     ✅ ${data.language} (${data.confidence}%)`);
-            return { ...data, method: "L12-kimi-k2-instruct", weight: 9 };
-        }
-    } catch (e) { console.log(`    L12 Kimi-K2     ❌ ${e.message.slice(0, 70)}`); }
-    return null;
-}
-// ╚══════════════════════════════════════════════════════════════════╝
-// ╔══════════════════════════════════════════════════════════════════╗
-// ║  🤖 LLM CALL #4 — QWEN3-32B (Language Detection)               ║
-// ║  Model: qwen/qwen3-32b via Groq                                ║
-// ║  Provider: Groq (free tier)  |  Weight: 8                      ║
-// ╚══════════════════════════════════════════════════════════════════╝
-async function detectGemini(text) {
-    try {
-        const res = await withTimeout(
-            groq.chat.completions.create({  // <--- 🔥 LLM CALL: Qwen3-32B via Groq
-                model: "qwen/qwen3-32b",
-                response_format: { type: "json_object" },
-                temperature: 0.05,
-                max_tokens: 200,
-                messages: [
-                    { role: "system", content: "You are a multilingual language identification expert. Output only valid JSON. /no_think" },
-                    { role: "user",   content: buildLangPrompt(text) },
-                ],
-            }),
-            15000, "Qwen3"
-        );
-        const raw = (res.choices[0]?.message?.content || "").replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
-        const data = parseAIResponse(raw);
-        if (data) {
-            console.log(`    L13 Qwen3-32b   ✅ ${data.language} (${data.confidence}%)`);
-            return { ...data, method: "L13-qwen3-32b", weight: 8 };
-        }
-    } catch (e) { console.log(`    L13 Qwen3-32b   ❌ ${e.message.slice(0, 70)}`); }
     return null;
 }
 // ╚══════════════════════════════════════════════════════════════════╝
@@ -743,19 +689,12 @@ async function detectLanguage(text) {
     if (l3) { l3.weight = 1; console.log(`  L3 N-gram         ✅ ${l3.language} (${l3.confidence}%)`); votes.push(l3); }
     const l4 = detectFranc(text);
     if (l4) { l4.weight = 1; console.log(`  L4 Franc          ✅ ${l4.language} (${l4.method})`); votes.push(l4); }
-    const activeModels = [];
-    console.log(`  Firing AI layers in parallel...`);
-    const groqPromises = GROQ_MODELS.map(({ id, label, weight }, idx) =>
-        detectGroqModel(id, label, weight, text, idx * 300)
-    );
-    activeModels.push(detectHuggingFace(text));
-    activeModels.push(...groqPromises);
-    activeModels.push(detectClaude(text));
-    activeModels.push(detectGemini(text));
-    const aiResults = await Promise.all(activeModels);
+    if (groq || hf) console.log(`  Firing AI layers in parallel...`);
+    const aiResults = await Promise.all([
+        detectHuggingFace(text),
+        ...GROQ_MODELS.map((model, idx) => detectGroqModel(model, text, idx * 300)),
+    ]);
     for (const r of aiResults) { if (r) votes.push(r); }
-    const hfResult = aiResults[0];
-    const groqResults = aiResults.slice(1, 1 + GROQ_MODELS.length);
     if (!votes.length) return {
         language: "English", confidence: 0, method: "no-votes",
         scoreMap: {}, activeCount: 0, allVotes: [], wordAnalysis: l5,
@@ -800,7 +739,7 @@ async function detectLanguage(text) {
     finalConf = Math.min(99, finalConf);
     if (codeMix.isCodeMixed && sorted.length > 1) {
         finalConf = Math.max(finalConf - 2, Math.round(finalConf * 0.98));
-        const aiVotes = votes.filter(v => v.method && /^L(6|7|11|12|13)/.test(v.method));
+        const aiVotes = votes.filter(v => v.method && /^L(6|11|12|13)/.test(v.method));
         const aiWinVotes = aiVotes.filter(v => v.language === winner).length;
         if (aiVotes.length >= 4 && aiWinVotes / aiVotes.length >= 0.75) {
             finalConf = Math.max(finalConf, 95);
@@ -909,77 +848,21 @@ Return JSON:
   "suggestedFollowUpDate": "<ISO date 7 days from now>",
   "citizenActionNeeded": "<any document/info citizen must provide or None>"
 }`;
-    // ╔══════════════════════════════════════════════════════════════════╗
-    // ║  🤖 LLM CALL #6 — KIMI-K2 (Grievance Synthesis — PRIMARY)      ║
-    // ║  Model: moonshotai/kimi-k2-instruct via Groq                    ║
-    // ║  Purpose: Classify dept, severity, generate formal grievance    ║
-    // ╚══════════════════════════════════════════════════════════════════╝
-    try {
-        console.log(`  🧠 Synthesis: trying Kimi-K2...`);
-        const res = await withTimeout(
-            groq.chat.completions.create({  // <--- 🔥 LLM CALL: Kimi-K2 Synthesis
-                model: "moonshotai/kimi-k2-instruct",
-                response_format: { type: "json_object" },
-                temperature: 0.2,
-                max_tokens: 2500,
-                messages: [
-                    { role: "system", content: systemPrompt },
-                    { role: "user",   content: userPrompt },
-                ],
-            }),
-            25000, "Kimi-Synthesis"
-        );
-        const raw = (res.choices[0]?.message?.content || "").replace(/```json|```/gi, "").trim();
-        const parsed = JSON.parse(raw);
-        console.log(`  🧠 Synthesis: Kimi-K2 ✅`);
-        parsed._synthesisModel = "kimi-k2-instruct";
-        return parsed;
-    } catch (e) { console.log(`  🧠 Synthesis: Kimi-K2 ❌ ${e.message.slice(0, 60)} — falling back`); }
-    // ╔══════════════════════════════════════════════════════════════════╗
-    // ║  🤖 LLM CALL #7 — QWEN3-32B (Grievance Synthesis — FALLBACK 1) ║
-    // ║  Model: qwen/qwen3-32b via Groq                                ║
-    // ║  Purpose: Fallback if Kimi-K2 fails                            ║
-    // ╚══════════════════════════════════════════════════════════════════╝
-    try {
-        console.log(`  💡 Synthesis: trying Qwen3-32B...`);
-        const res = await withTimeout(
-            groq.chat.completions.create({  // <--- 🔥 LLM CALL: Qwen3-32B Synthesis
-                model: "qwen/qwen3-32b",
-                response_format: { type: "json_object" },
-                temperature: 0.2,
-                max_tokens: 2500,
-                messages: [
-                    { role: "system", content: systemPrompt + " /no_think" },
-                    { role: "user",   content: userPrompt },
-                ],
-            }),
-            25000, "Qwen3-Synthesis"
-        );
-        const raw = (res.choices[0]?.message?.content || "").replace(/<think>[\s\S]*?<\/think>/gi, "").replace(/```json|```/gi, "").trim();
-        const parsed = JSON.parse(raw);
-        console.log(`  💡 Synthesis: Qwen3-32B ✅`);
-        parsed._synthesisModel = "qwen3-32b";
-        return parsed;
-    } catch (e) { console.log(`  💡 Synthesis: Qwen3-32B ❌ ${e.message.slice(0, 60)} — falling back`); }
-    // ╔══════════════════════════════════════════════════════════════════╗
-    // ║  🤖 LLM CALL #8 — LLAMA-4-SCOUT (Grievance Synthesis — FINAL)  ║
-    // ║  Model: meta-llama/llama-4-scout-17b-16e-instruct via Groq      ║
-    // ║  Purpose: Last-resort fallback if both Kimi & Qwen fail         ║
-    // ╚══════════════════════════════════════════════════════════════════╝
-    console.log(`  ⚡ Synthesis: using Groq Llama-4-Scout...`);
-    const res = await groq.chat.completions.create({  // <--- 🔥 LLM CALL: Llama-4-Scout Synthesis
-        model: "meta-llama/llama-4-scout-17b-16e-instruct",
-        response_format: { type: "json_object" },
-        temperature: 0.2,
-        max_tokens : 2000,
-        messages   : [
-            { role: "system", content: systemPrompt },
-            { role: "user",   content: userPrompt },
-        ],
-    });
-    const parsed = JSON.parse(res.choices[0].message.content);
-    parsed._synthesisModel = "groq-llama4-scout";
-    return parsed;
+    if (groq) {
+        for (const model of GROQ_MODELS) {
+            try {
+                const raw = await askGroq(model, systemPrompt, userPrompt, { temperature: 0.2, maxTokens: 4000, timeoutMs: 25000 });
+                const parsed = JSON.parse(raw.replace(/```json|```/gi, "").trim());
+                if (!DEPARTMENT_REGISTRY[parsed.department]) throw new Error(`unknown department "${parsed.department}"`);
+                if (!["CRITICAL","HIGH","MEDIUM","LOW"].includes(parsed.severity)) throw new Error(`unknown severity "${parsed.severity}"`);
+                console.log(`  🧠 Synthesis: ${model.id} ✅`);
+                parsed._synthesisModel = model.id;
+                return parsed;
+            } catch (e) { console.log(`  🧠 Synthesis: ${model.id} ❌ ${e.message.slice(0, 60)} — trying the next one`); }
+        }
+    }
+    console.log(`  📏 Synthesis: using the built-in rules`);
+    return synthesizeWithRules({ text, langResult, locStr: geoData ? locStr : null, preDept, departments: DEPARTMENT_REGISTRY });
 }
 // ╚══════════════════════════════════════════════════════════════════╝
 app.post("/analyze", async (req, res) => {
@@ -1120,7 +1003,7 @@ app.post("/analyze", async (req, res) => {
             logic                  : ai.logic,
             suggestedFollowUpDate  : ai.suggestedFollowUpDate,
             citizenActionNeeded    : ai.citizenActionNeeded,
-            synthesisModel         : ai._synthesisModel || "groq-llama4-scout",
+            synthesisModel         : ai._synthesisModel,
             slaDeadline,
             escalationChain,
         });
@@ -1412,20 +1295,18 @@ app.get("/health", (req, res) => {
     const dbSize  = (() => { try { return require("fs").statSync(DB_PATH).size; } catch { return 0; } })();
     res.json({
         status      : "ok",
-        service     : "JanVaani Operator Engine v13 — LLM-First Universal",
-        database    : { path: DB_PATH, totalTickets: dbStats.total, sizeBytes: dbSize },
+        service     : "JanVaani Operator Engine v14 — LLM-First Universal",
+        database    : { totalTickets: dbStats.total, sizeBytes: dbSize },
         llmApis     : {
-            groq    : { active: true,  models: [...GROQ_MODELS.map(m => m.id), "moonshotai/kimi-k2-instruct", "qwen/qwen3-32b"] },
-            huggingFace: { active: true, model: "papluca/xlm-roberta-base-language-detection" },
+            groq    : { active: !!groq, models: GROQ_MODELS.map(m => m.id) },
+            huggingFace: { active: !!hf, model: "papluca/xlm-roberta-base-language-detection" },
         },
-        synthesisModel: "kimi-k2-instruct → qwen3-32b → llama-4-scout (all free via Groq)",
+        synthesisModel: groq ? [...GROQ_MODELS.map(m => m.id), "built-in rules"].join(" → ") : "built-in rules",
         departments : Object.keys(DEPARTMENT_REGISTRY).length,
         langLayers  : [
             "L1-unicode", "L3-ngram(hint)", "L4-franc(hint)", "L5-word-analysis(hint)",
-            "L6-groq-llama4-scout", "L7-groq-llama3.3-70b",
             "L11-hf-xlm-roberta",
-            "L12-kimi-k2-instruct",
-            "L13-qwen3-32b",
+            ...GROQ_MODELS.map(m => m.label),
             "code-mix-detector",
         ],
         weightHierarchy: "LLMs (6-9) >> Word Analysis (2) >> N-gram/Franc (1)",
@@ -1610,14 +1491,9 @@ app.listen(PORT, "0.0.0.0", () => {
   JanVaani v14
   ─────────────────────────────────────────
   http://localhost:${PORT}  │  ${count} tickets  │  ${langCount} langs  │  ${scriptCount} scripts
-  LLMs (5 agents)                    Weight
-   Kimi-K2-Instruct   Groq FREE        9
-   Qwen3-32B          Groq FREE        8
-   Llama-4-Scout      Groq FREE        6
-   Llama-3.3-70B      Groq FREE        6
-   XLM-RoBERTa        HuggingFace      3
+  AI layers: Groq ${groq ? "ON" : "OFF (no key)"} │ HuggingFace ${hf ? "ON" : "OFF (no key)"}
   Heuristics           Unicode w:10 │ Words w:2-6 │ N-gram w:1 │ Franc w:1
-  Synthesis            Kimi-K2 → Qwen3 → Llama-4 (free cascade)
+  Synthesis            GPT-OSS 120B → Qwen 3.8 → GPT-OSS 20B → built-in rules
   Disambiguation       Devanagari(7) · Bengali(2) · Arabic(2)
   Code-mixing          enabled
   ─────────────────────────────────────────

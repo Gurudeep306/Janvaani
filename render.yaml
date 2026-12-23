@@ -1,0 +1,17 @@
+# One free web service that serves the operator page, the admin page and the API.
+services:
+  - type: web
+    name: janvaani
+    runtime: node
+    plan: free
+    buildCommand: npm ci --prefix frontend --include=dev && npm run build --prefix frontend && npm ci --prefix Backend
+    startCommand: npm start --prefix Backend
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Optional. Without them the app uses its built-in language and keyword rules.
+      - key: GROQ_API_KEY
+        sync: false
+      - key: HUGGINGFACE_TOKEN
+        sync: false

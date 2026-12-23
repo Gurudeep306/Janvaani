@@ -287,6 +287,8 @@ const STATUS_STYLES = {
 };
 const getDefaultApiBase = () => {
   if (typeof window === "undefined") return "http://127.0.0.1:4000";
+  // The built site is served by the backend itself, so the API is at the same address.
+  if (process.env.NODE_ENV === "production") return window.location.origin;
   return `${window.location.protocol}//${window.location.hostname}:4000`;
 };
 const API_BASE_URL = (process.env.REACT_APP_API_BASE_URL || getDefaultApiBase()).replace(/\/+$/, "");
@@ -871,7 +873,8 @@ export default function App() {
                 </div>
                 <EmblemRingSVG size={48} style={{ opacity:0.5 }} />
               </div>
-              <div style={{ fontSize:13, fontWeight:700, color:"#38bdf8", letterSpacing:3, textTransform:"uppercase", textAlign:"center" }}>Government of India</div>
+              <div style={{ fontSize:13, fontWeight:700, color:"#38bdf8", letterSpacing:3, textTransform:"uppercase", textAlign:"center" }}>Student demo project</div>
+              <div style={{ fontSize:13, color:"#cbd5e1", textAlign:"center", marginTop:6 }}>Not a government website. Please do not enter real names or phone numbers.</div>
               <div style={{ fontSize:11, fontWeight:600, color:"#475569", letterSpacing:2, textTransform:"uppercase", textAlign:"center", marginTop:4 }}>Citizen Grievance Redressal Portal</div>
             </div>
             <WaveDivider style={{ maxWidth:600, margin:"0 auto 24px", opacity:0.4 }} />
@@ -883,7 +886,7 @@ export default function App() {
                   { icon: <Languages size={20} />, value:"22+", label:"Languages", color:"#38bdf8" },
                   { icon: <Brain size={20} />, value:"AI",  label:"Powered",   color:"#a855f7" },
                   { icon: <Zap size={20} />, value:"24/7", label:"Available",  color:"#22c55e" },
-                  { icon: <Lock size={20} />, value:"100%", label:"Secure",    color:"#f59e0b" },
+                  { icon: <Lock size={20} />, value:"8", label:"Detectors",    color:"#f59e0b" },
                   { icon: <HeartHandshake size={20} />, value:"10+", label:"Departments", color:"#ec4899" },
                 ].map((stat, idx) => (
                   <div key={idx} className="stat-item" style={{ flex:1, textAlign:"center", padding:"24px 16px", borderRight: idx < 4 ? "1px solid rgba(255,255,255,0.06)" : "none", position:"relative", cursor:"default", animation:`statCount 0.6s cubic-bezier(0.34,1.56,0.64,1) ${0.1 + idx * 0.1}s both` }}>
@@ -972,7 +975,7 @@ export default function App() {
                   Your voice matters. Quick, secure, and accessible grievance management for every citizen across India.
                 </div>
                 <div style={{ fontSize:11, color:"#334155", marginTop:10 }}>
-                  Powered by AI-driven multi-language detection · Compliant with Government of India IT Standards
+                  Powered by AI-driven multi-language detection · Student project, not a government website
                 </div>
                 <TricolorBar style={{ marginTop:16, opacity:0.4 }} />
               </div>
